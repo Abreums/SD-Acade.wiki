@@ -121,9 +121,9 @@ Representa uma linha de produtos
 
 Exemplo:
  
-Org Vendas: BH, BA, Vitória da Conquista
-Canal de Distriuição: Restaurantes, Bares, Lanchonetes
-Setor de Atividade: sucos, embutidos, massas
+Org Vendas: BH, BA, Vitória da Conquista   
+Canal de Distriuição: Restaurantes, Bares, Lanchonetes   
+Setor de Atividade: sucos, embutidos, massas   
 
 ---
 
