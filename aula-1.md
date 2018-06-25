@@ -86,27 +86,27 @@ Exemplo, uma Ordem de Venda demanda o Centro (de onde sai o produto), mas não n
 
 ### Empresa
 
-Entidade Legal e unidade contábil independente
-No nível de empresa você cria:
-Balanços exigidos por lei
-Demonstração de Resultados
-Brasil
-Na empresa definimos a raiz do CNPJ
+- Entidade Legal e unidade contábil independente
+- No nível de empresa você cria:
+- Balanços exigidos por lei
+- Demonstração de Resultados
+- Brasil
+  - Na empresa definimos a raiz do CNPJ
 
 ---
 
 ### Organização de Vendas
 
-Distribuir mercadorias e serviços
-Negociar condições de vendas
-Ser responsável pelo produto e pretensões de ressarcimento
+- Distribuir mercadorias e serviços
+- Negociar condições de vendas
+- Ser responsável pelo produto e pretensões de ressarcimento
 
 ---
 
 ### Canal de Distribuição
 
-É o meio que os materias de vendas chegam ao cliente
-Representa uma estratégia de distribuição de mercadorias e/ou serviços a seus clientes.
+É o meio que os materias de vendas chegam ao cliente.   
+Representa uma estratégia de distribuição de mercadorias e/ou serviços a seus clientes.   
 Ex.; Atacado, Varejo, Internet, eCommerce.
 
 ---
@@ -159,6 +159,19 @@ Dentro do processo de vendas, o centro é chamado de “Centro Fornecedor”
 
 ---
 
+### Exemplo de Estrutura Organizacional
+
+- Empresa 1000
+  - Organização de Vendas 1000 Frankfurt
+    - 12 Revendedor
+      - 02 Motos
+    - 14 Serviços
+      - 08 Serviços
+  - Organização de vendas 1020 Berlin
+- Empresa 3000
+  - Organização de Vendas 1300 Munich
+
+---
 
 
 
