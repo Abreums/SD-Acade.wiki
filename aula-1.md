@@ -1,27 +1,29 @@
-# Agenda
+# Aula 1
 
-## Semana 1
+## Agenda
 
-## Semana 2
+### Semana 1
 
-## Semana 3
+### Semana 2
 
-## Semana 4 e 5
+### Semana 3
+
+### Semana 4 e 5
 - Expedição - Tipos de documentos
 - Overview WM
 - Integração com WM
 - Transportation
-. Fatauramento
+- Faturamento
 
 ### Semana 6, 7 e 8
-. Tipos de Condição
-. Sequência de Acesso
-. Esquema de Preço
-. Localização Brasil
+- Tipos de Condição
+- Sequência de Acesso
+- Esquema de Preço
+- Localização Brasil
 
 ---
 
-# SAP-ECC  
+## SAP-ECC  
 -  ABAP/4
 
 PP - Production
@@ -43,7 +45,7 @@ IS - Industry Solutions (customizações para nichos de indústria: oil&gas, agr
 
 ---
 
-SAP Evolution
+## SAP Evolution
 
 SAP ERP
 Conceito R/3
@@ -60,29 +62,29 @@ SAP Fiori
 
 ---
 
-# SAP Fiori
+## SAP Fiori
 
 Nova tecnologia para interface UX
 
 ---
 
-# Estrutura Organizacional
+## Estrutura Organizacional
 
-Empresa - nome, moeda, etc
-Área de Vendas
-Organização de Vendas
-Canal de Distribuição
-Setor de Atividade
-Centro - local logístico da mercadoria
-Depósito - dentro do centro, onde as mercadorias são guardadas
-Local de Expedição - dentro do centro, onde as mercadorias são expedidas
+- Empresa - nome, moeda, etc
+- Área de Vendas
+  - Organização de Vendas
+  - Canal de Distribuição
+  - Setor de Atividade
+- Centro - local logístico da mercadoria
+- Depósito - dentro do centro, onde as mercadorias são guardadas
+- Local de Expedição - dentro do centro, onde as mercadorias são expedidas
 
 Alguns documentos podem demandar todos ou parte das informações.
 Exemplo, uma Ordem de Venda demanda o Centro (de onde sai o produto), mas não necessariamente o Local de Expedição (dentro do centro como sai o produto).
 
 ---
 
-Empresa
+### Empresa
 
 Entidade Legal e unidade contábil independente
 No nível de empresa você cria:
@@ -90,9 +92,10 @@ Balanços exigidos por lei
 Demonstração de Resultados
 Brasil
 Na empresa definimos a raiz do CNPJ
+
 ---
 
-Organização de Vendas
+### Organização de Vendas
 
 Distribuir mercadorias e serviços
 Negociar condições de vendas
@@ -100,7 +103,7 @@ Ser responsável pelo produto e pretensões de ressarcimento
 
 ---
 
-Canal de Distribuição
+### Canal de Distribuição
 
 É o meio que os materias de vendas chegam ao cliente
 Representa uma estratégia de distribuição de mercadorias e/ou serviços a seus clientes.
@@ -108,13 +111,13 @@ Ex.; Atacado, Varejo, Internet, eCommerce.
 
 ---
 
-Setor de Atividades
+### Setor de Atividades
 
 Representa uma linha de produtos
 
 ---
 
-Áreas de Vendas
+### Áreas de Vendas
 
 Exemplo:
  
@@ -124,7 +127,7 @@ Setor de Atividade: sucos, embutidos, massas
 
 ---
 
-Dica: certificação!
+#### Dica: certificação!
 
 Uma empresa pode ter muitas Organizações de Vendas.
 Uma Organização de Vendas só pode estar ligada a uma Empresa.
