@@ -138,10 +138,26 @@ Uma Organização de Vendas só pode estar ligada a uma Empresa.
 
 Dentro do processo de vendas, o centro é chamado de “Centro Fornecedor”
 
-Unidade física onde estão as mercadorias para serem comercializadas.
-No Brasil (4 dígitos finais do CNPJ - filial)
-Um Centro pode fornecer várias áreas de vendas
-Um Centro só pode estar ligado a uma única empresa.
+- Unidade física onde estão as mercadorias para serem comercializadas.
+  - No Brasil (4 dígitos finais do CNPJ - filial)
+- Um Centro pode fornecer várias áreas de vendas
+- Um Centro só pode estar ligado a uma única empresa.
+
+---
+
+### Depósito
+
+Área física dentro do centro para armazenagem dos materiais.
+
+---
+
+### Local de Expedição
+
+- Controla as atividades da expedição. 
+- Unidade responsável por processar um local de expedição
+- Ex.: Rampa Rodoviária, Rampa Ferroviária
+
+---
 
 
 
