@@ -88,3 +88,27 @@ As contações podem ter itens de mesmo id... ao gerar a ordem o sistema vai ger
 Após a geração da Ordem de venda, o sistema poderá gerar "mensagens de saída" (ex.: emails,impressão.) para comunicar a geração do documento.     
 
 ---
+## Expedição -> Depósito
+- Entrega 1 (recebedor da mercadoria 1)
+  - gera
+- Ordem de Transporte 1 (OR 327) => msg (lista de picking)
+   
+ou    
+   
+- Entrega 2 (recebedor da mercadoria 2)
+  - gera
+- OR 413
+- OR 417
+--- 
+## Expedição -> Faturamento
+...
+---
+## Faturamento
+Atualiza:
+- Conta de crédito do cliente
+- Sistema de informação de vendas (relatórios)
+- Ordem do cliente + Entrega
+- Documento contábil
+- Análise de resultados (COPA)
+- Nota Fiscal (Brasil)
+---
