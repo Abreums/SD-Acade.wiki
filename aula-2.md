@@ -50,3 +50,18 @@ comandos SAP
 VA01 - cria   
 VA02 - ALTERA   
 VA03 -    
+---
+## Estrutura dos documentos
+- Ordem
+  - Ordem Cabeçário
+  - Item 1
+    - Divisão de remessa (contém a data de entrega do item)
+  - Item 2
+    - Divisão de remessa 1
+    - Divisão de remessa 2
+- Entrega
+  - Ordem Cabeçário
+    - Item 1
+    - Item 2
+O doc de Entrega não referencia a Divisão de remessa.   
+O documento subsequente referencia os itens do documento anterior.  
