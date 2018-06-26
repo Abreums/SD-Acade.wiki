@@ -47,25 +47,25 @@ IS - Industry Solutions (customizações para nichos de indústria: oil&gas, agr
 
 ## SAP Evolution
 
-SAP ERP
-Conceito R/3
-All in One
-User Interface
-SAP Hanna
-Evolução de Hardware
-Performance
-SAP S/4HANA
-Simplificação
-Amigável
-UX
-SAP Fiori
-
+SAP ERP   
+Conceito R/3   
+All in One   
+User Interface   
+SAP Hanna   
+Evolução de Hardware    
+Performance   
+SAP S/4HANA   
+Simplificação   
+Amigável   
+UX   
+SAP Fiori   
+   
 ---
 
 ## SAP Fiori
 
 Nova tecnologia para interface UX
-
+    
 ---
 
 ## Estrutura Organizacional
@@ -79,8 +79,8 @@ Nova tecnologia para interface UX
 - Depósito - dentro do centro, onde as mercadorias são guardadas
 - Local de Expedição - dentro do centro, onde as mercadorias são expedidas
 
-Alguns documentos podem demandar todos ou parte das informações.
-Exemplo, uma Ordem de Venda demanda o Centro (de onde sai o produto), mas não necessariamente o Local de Expedição (dentro do centro como sai o produto).
+Alguns documentos podem demandar todos ou parte das informações.   
+Exemplo, uma Ordem de Venda demanda o Centro (de onde sai o produto), mas não necessariamente o Local de Expedição (dentro do centro como sai o produto).   
 
 ---
 
@@ -105,15 +105,15 @@ Exemplo, uma Ordem de Venda demanda o Centro (de onde sai o produto), mas não n
 
 ### Canal de Distribuição
 
-É o meio que os materias de vendas chegam ao cliente.   
-Representa uma estratégia de distribuição de mercadorias e/ou serviços a seus clientes.   
-Ex.; Atacado, Varejo, Internet, eCommerce.
+É o meio que os materias de vendas chegam ao cliente.     
+Representa uma estratégia de distribuição de mercadorias e/ou serviços a seus clientes.      
+Ex.; Atacado, Varejo, Internet, eCommerce.   
 
 ---
 
 ### Setor de Atividades
 
-Representa uma linha de produtos
+Representa uma linha de produtos    
 
 ---
 
@@ -121,22 +121,22 @@ Representa uma linha de produtos
 
 Exemplo:
  
-Org Vendas: BH, BA, Vitória da Conquista   
-Canal de Distriuição: Restaurantes, Bares, Lanchonetes   
-Setor de Atividade: sucos, embutidos, massas   
+Org Vendas: BH, BA, Vitória da Conquista     
+Canal de Distriuição: Restaurantes, Bares, Lanchonetes     
+Setor de Atividade: sucos, embutidos, massas     
 
 ---
 
 #### Dica: certificação!
 
-Uma empresa pode ter muitas Organizações de Vendas.
-Uma Organização de Vendas só pode estar ligada a uma Empresa.
+Uma empresa pode ter muitas Organizações de Vendas.    
+Uma Organização de Vendas só pode estar ligada a uma Empresa.   
 
 ---
 
 ### Centro
 
-Dentro do processo de vendas, o centro é chamado de “Centro Fornecedor”
+Dentro do processo de vendas, o centro é chamado de “Centro Fornecedor”   
 
 - Unidade física onde estão as mercadorias para serem comercializadas.
   - No Brasil (4 dígitos finais do CNPJ - filial)
@@ -147,7 +147,7 @@ Dentro do processo de vendas, o centro é chamado de “Centro Fornecedor”
 
 ### Depósito
 
-Área física dentro do centro para armazenagem dos materiais.
+Área física dentro do centro para armazenagem dos materiais.   
 
 ---
 
