@@ -65,3 +65,15 @@ VA03 -
     - Item 2
 O doc de Entrega não referencia a Divisão de remessa.   
 O documento subsequente referencia os itens do documento anterior.  
+---
+## Estrutura dos documentos   
+- Ordem Padrão
+  - Emissor da ordem: 2387
+  - Recebedor da mercadoria: 4876
+  - Itens
+    - Item  Material Qtde
+    - 10    1400-100  20UN   
+      - 1   01-nov 20PC
+    - 20    1400-200   50UN
+      - 1   01-nov 20PC
+      - 2   01-jan 30PC
