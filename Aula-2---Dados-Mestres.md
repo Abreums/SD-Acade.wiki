@@ -29,4 +29,10 @@
 - Material origin: 1-foreign imported directly, 2-foreign acquired nationality, 0-National
 - produced in-house - produzido no Brasil
 ---
-## Cliente
+## Material - Expansção por Organização de Vendas
+- Aba 1
+  - Unidade de comercialização é definida da expanção do material na Organização de Vendas dos Dados Mestres
+    - Exemplo: comercializado em unidade diferente (caixa ao invés de garrafa)
+- Aba 2
+  - bonus
+  - grupo
