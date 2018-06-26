@@ -77,3 +77,10 @@ O documento subsequente referencia os itens do documento anterior.
     - 20    1400-200   50UN
       - 1   01-nov 20PC
       - 2   01-jan 30PC
+---
+## Pré-vendas -> Vendas
+Cotação 1(cliente 1)  + Cotação 2(cliente 2)
+         __funil__   
+ - Ordem 1
+ - OR 6732 -> Confirmação da ordem
+As contações podem ter itens de mesmo id... ao gerar a ordem o sistema vai gerar uma linha na ordem para cada item da cada cotação, mesmo que tenham mesmo id. O sistema não agrupa os itens.
