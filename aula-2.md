@@ -1,5 +1,3 @@
-# Aula 2
-
 ## Documentos de Venda
 
 O fluxo mais básico de documentos de vendas é:
@@ -83,8 +81,10 @@ O documento subsequente referencia os itens do documento anterior.
 Cotação 1(cliente 1)  + Cotação 2(cliente 2)     
         -   __funil__   
  - Ordem 1
- - OR 6732 -> Confirmação da ordem
+ - OR 6732 -> Confirmação da ordem   
+    
 As contações podem ter itens de mesmo id... ao gerar a ordem o sistema vai gerar uma linha na ordem para cada item da cada cotação, mesmo que tenham mesmo id. O sistema não agrupa os itens.
-   
-Após a geração da Ordem de venda, o sistema poderá gerar "mensagens de saída" (ex.: emails,impressão.) para comunicar a geração do documento.   
+     
+Após a geração da Ordem de venda, o sistema poderá gerar "mensagens de saída" (ex.: emails,impressão.) para comunicar a geração do documento.     
+
 ---
