@@ -1,4 +1,6 @@
-Exercício 1 - Organização de Vendas
+### Exercício 1 - Organização de Vendas   
+MABREU    
+password   
 
 spro
 org vendas - copiar - LK01 PARA mabreu
