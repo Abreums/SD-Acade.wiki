@@ -24,25 +24,25 @@
 ---
 
 ## SAP-ECC  
--  ABAP/4
-
-PP - Production
-MM - Material mgt
-QM - Quality mgt
-SD - Sales & Distribution
-
-FI - Financials
-CO - Controling (custos de material)
-AM - Contab Imobilizaddo
-
-PS - Project Mgt
-
-HR - Human Resources
-PM - Plan Maintanance (manutenção de máquinas e frotas)
-
-WF - Workflow
-IS - Industry Solutions (customizações para nichos de indústria: oil&gas, agro, automotiva, retail, AFS (Apearal and Fation Solution, ex. Hering))
-
+-  ABAP/4   
+   
+PP - Production   
+MM - Material mgt   
+QM - Quality mgt   
+SD - Sales & Distribution   
+    
+FI - Financials   
+CO - Controling (custos de material)   
+AM - Contab Imobilizaddo   
+    
+PS - Project Mgt   
+    
+HR - Human Resources   
+PM - Plan Maintanance (manutenção de máquinas e frotas)   
+   
+WF - Workflow   
+IS - Industry Solutions (customizações para nichos de indústria: oil&gas, agro, automotiva, retail, AFS (Apearal and Fation Solution, ex. Hering))   
+   
 ---
 
 ## SAP Evolution
