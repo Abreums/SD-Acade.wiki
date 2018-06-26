@@ -13,7 +13,12 @@ O fluxo mais básico de documentos de vendas é:
 
 - Expedição / Remessa
   - Entrega ---- Saída de mercadoria
-  - Ordem de Transporte + Expedição
+  - Ordem de Transporte + Expedição   
+
 - Faturamento
   - Documento de faturamento
+
+
+Todos os documentos acima geram movimentações de materiais e/ou planejamento da produção).   
+
 
