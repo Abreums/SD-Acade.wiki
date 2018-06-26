@@ -32,3 +32,16 @@ Todos os documentos acima geram movimentações de materiais e/ou planejamento d
 - O documento de faturamento é a base para o faturamento e os docume conábeis relevantes.  
 
 - O SAP é um sistema integrado, preicsa avisar o FI que houve a baixa 
+---   
+## Fluxo de Vendas   
+1. Order Padrão => documento   
+   - Doc:
+     - Ordem Padrão: 6839
+       - Remessa: 80002832
+       - Ordem de transporte WMS 282
+       - FM fornecimento de mercadorias 4900001537
+         - Fatura 90005371
+         - Doc contábil
+2. Entrega   
+3. Doc Faturamento   
+4. Doc Contábil   
