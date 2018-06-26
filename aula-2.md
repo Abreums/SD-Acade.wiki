@@ -14,6 +14,7 @@ O fluxo mais básico de documentos de vendas é:
 - Expedição / Remessa
   - Entrega ---- Saída de mercadoria
   - Ordem de Transporte + Expedição   
+---
 
 - Faturamento
   - Documento de faturamento
@@ -84,3 +85,6 @@ Cotação 1(cliente 1)  + Cotação 2(cliente 2)
  - Ordem 1
  - OR 6732 -> Confirmação da ordem
 As contações podem ter itens de mesmo id... ao gerar a ordem o sistema vai gerar uma linha na ordem para cada item da cada cotação, mesmo que tenham mesmo id. O sistema não agrupa os itens.
+   
+Após a geração da Ordem de venda, o sistema poderá gerar "mensagens de saída" (ex.: emails,impressão.) para comunicar a geração do documento.   
+---
