@@ -21,4 +21,14 @@ O fluxo mais básico de documentos de vendas é:
 
 Todos os documentos acima geram movimentações de materiais e/ou planejamento da produção).   
 
+---
+ 
+### Execução de Processos de Vendas
 
+- Contatos e ativiades são doc para o suporte de vendas e pré-vendas.   
+- Solicitações de cotação, cotações, contratos, programs de remessas e ordens padrão são exemplos de tipos de doc de vendas.   
+- Entregas, necessidades de transporte e expedições são 
+- O doc de saída de mercadorias contém modificaçẽos que envolvem estoques
+- O documento de faturamento é a base para o faturamento e os docume conábeis relevantes.  
+
+- O SAP é um sistema integrado, preicsa avisar o FI que houve a baixa 
