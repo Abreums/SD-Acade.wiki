@@ -45,3 +45,8 @@ Todos os documentos acima geram movimentações de materiais e/ou planejamento d
 2. Entrega   
 3. Doc Faturamento   
 4. Doc Contábil   
+---
+comandos SAP
+VA01 - cria   
+VA02 - ALTERA   
+VA03 -    
