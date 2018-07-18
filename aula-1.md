@@ -121,9 +121,11 @@ Representa uma linha de produtos
 
 Exemplo:
  
-Org Vendas: BH, BA, Vitória da Conquista     
-Canal de Distriuição: Restaurantes, Bares, Lanchonetes     
-Setor de Atividade: sucos, embutidos, massas     
+Org Vendas: Tial, PifPaf
+Canal de Distriuição: Atacado, Varejo     (Armazenagem, Institucional, Integrados, MercExterno, Redes, Revenda Secos, Terceiros, Varejo)
+Setor de Atividade (Divisão no C4C): sucos, embutidos, massas     (AL, AR, OU, 01)
+
+Obs.: Escritório de Vendas e Equipe de Vendas são atributos do Cliente
 
 ---
 
